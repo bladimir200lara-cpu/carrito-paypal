@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE productos SYSTEM "productos.dtd">
+
+<productos>
+
+    <producto>
+        <nombre>Yamaha MT-09</nombre>
+        <descripcion>Naked deportiva de alto rendimiento</descripcion>
+        <precio>12000</precio>
+        <stock>5</stock>
+    </producto>
+
+    <producto>
+        <nombre>Honda CB190R</nombre>
+        <descripcion>Motocicleta urbana deportiva</descripcion>
+        <precio>6500</precio>
+        <stock>10</stock>
+    </producto>
+
+    <producto>
+        <nombre>KTM Duke 200</nombre>
+        <descripcion>Motocicleta naked ligera</descripcion>
+        <precio>7200</precio>
+        <stock>8</stock>
+    </producto>
+
+</productos>

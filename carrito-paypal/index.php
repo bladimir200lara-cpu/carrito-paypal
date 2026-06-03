@@ -45,173 +45,212 @@ $productos = $stmt->fetchAll();
     <link rel="stylesheet" href="estilos.css">
 
     <style>
-    body {
+    *{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
     font-family: Arial, sans-serif;
-    background: #e5e7eb;
-    margin: 0;
-    padding: 20px;
+    background:#111827;
+    color:white;
+    padding:20px;
 }
 
-header {
-    display: flex;
-    justify-content: space-between;
-    align-items: center;
-    background: #111827;
-    color: white;
-    padding: 15px 30px;
-    margin-bottom: 20px;
-    border-bottom: 4px solid #06b6d4;
+/* HEADER */
+
+header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    background:#0f172a;
+    border-bottom:3px solid #00d4ff;
+    padding:20px 30px;
+    margin-bottom:25px;
+    border-radius:10px;
 }
 
-header h1 {
-    color: #22d3ee;
-    margin: 0;
+header h1{
+    color:#00d4ff;
 }
 
-header a {
-    color: white;
-    text-decoration: none;
-    margin-left: 15px;
-    font-weight: bold;
-    transition: 0.3s;
+header a{
+    color:white;
+    text-decoration:none;
+    margin-left:15px;
+    font-weight:bold;
+    transition:0.3s;
 }
 
-header a:hover {
-    color: #22d3ee;
+header a:hover{
+    color:#00d4ff;
 }
 
-.contenedor {
-    display: flex;
-    flex-wrap: wrap;
-    gap: 25px;
-    justify-content: center;
+/* PRODUCTOS */
+
+.contenedor{
+    display:flex;
+    flex-wrap:wrap;
+    justify-content:center;
+    gap:25px;
 }
 
-.card {
-    background: white;
-    border-radius: 12px;
-    width: 300px;
-    padding: 15px;
-    text-align: center;
-    box-shadow: 0 6px 15px rgba(0,0,0,0.15);
-    transition: 0.3s;
+.card{
+    background:#1f2937;
+    width:300px;
+    padding:15px;
+    border-radius:15px;
+    text-align:center;
+    border:1px solid #374151;
+    transition:0.3s;
+    box-shadow:0 0 15px rgba(0,212,255,.15);
 }
 
-.card:hover {
-    transform: translateY(-8px);
+.card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px rgba(0,212,255,.5);
 }
 
-.card img {
-    width: 100%;
-    height: 180px;
-    object-fit: cover;
-    border-radius: 8px;
+.card img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+    border-radius:10px;
 }
 
-.card h3 {
-    color: #111827;
-    margin-top: 10px;
+.card h3{
+    margin:12px 0;
+    color:#00d4ff;
 }
 
-.card p {
-    color: #555;
+.card p{
+    margin:8px 0;
 }
 
-.btn {
-    background: #06b6d4;
-    color: white;
-    border: none;
-    padding: 10px 15px;
-    cursor: pointer;
-    border-radius: 6px;
-    text-decoration: none;
-    display: inline-block;
-    font-weight: bold;
-    transition: 0.3s;
+/* BOTONES */
+
+.btn{
+    background:#00d4ff;
+    color:#000;
+    padding:10px 15px;
+    border:none;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+    cursor:pointer;
+    display:inline-block;
+    transition:.3s;
 }
 
-.btn:hover {
-    background: #0891b2;
+.btn:hover{
+    background:#00a8cc;
+    transform:scale(1.05);
 }
 
-.btn-danger {
-    background: #dc3545;
+.btn-danger{
+    background:#dc3545;
+    color:white;
 }
 
-.btn-danger:hover {
-    background: #b91c1c;
+.btn-danger:hover{
+    background:#b91c1c;
 }
 
-.btn-info {
-    background: #374151;
+.btn-info{
+    background:#374151;
+    color:white;
 }
 
-.btn-info:hover {
-    background: #1f2937;
+.btn-info:hover{
+    background:#4b5563;
 }
 
-table {
-    width: 100%;
-    border-collapse: collapse;
-    background: white;
-    margin-top: 20px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+/* FORMULARIO ADMIN */
+
+form{
+    background:#1f2937;
+    max-width:600px;
+    margin:25px auto;
+    padding:25px;
+    border-radius:15px;
+    border:1px solid #374151;
+    box-shadow:0 0 20px rgba(0,212,255,.2);
 }
 
-th,
-td {
-    padding: 12px;
-    border: 1px solid #d1d5db;
-    text-align: left;
-}
-
-th {
-    background: #111827;
-    color: #22d3ee;
-}
-
-tr:hover {
-    background: #f3f4f6;
-}
-
-form {
-    background: white;
-    padding: 20px;
-    border-radius: 12px;
-    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
-    max-width: 500px;
-    margin: 20px auto;
-}
-
-form h3 {
-    text-align: center;
-    color: #111827;
+form h3{
+    text-align:center;
+    margin-bottom:20px;
+    color:#00d4ff;
 }
 
 form input,
-form textarea {
-    width: 100%;
-    padding: 10px;
-    margin: 10px 0;
-    box-sizing: border-box;
-    border: 1px solid #cbd5e1;
-    border-radius: 6px;
+form textarea{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:none;
+    border-radius:8px;
+    background:#374151;
+    color:white;
 }
 
-form input:focus,
-form textarea:focus {
-    outline: none;
-    border-color: #06b6d4;
+form input::placeholder,
+form textarea::placeholder{
+    color:#cbd5e1;
 }
 
-.stock {
-    color: #16a34a;
-    font-weight: bold;
+/* TABLAS */
+
+table{
+    width:100%;
+    border-collapse:collapse;
+    background:#1f2937;
+    margin-top:30px;
+    border-radius:10px;
+    overflow:hidden;
 }
 
-.agotado {
-    color: #dc2626;
-    font-weight: bold;
+th{
+    background:#00d4ff;
+    color:black;
+    padding:12px;
+}
+
+td{
+    padding:12px;
+    border:1px solid #374151;
+}
+
+tr:hover{
+    background:#273549;
+}
+
+/* CARRITO */
+
+#paypal-button-container{
+    margin-top:30px;
+}
+
+.total{
+    color:#00ff88;
+    font-size:22px;
+    font-weight:bold;
+}
+
+/* SCROLL */
+
+::-webkit-scrollbar{
+    width:10px;
+}
+
+::-webkit-scrollbar-track{
+    background:#111827;
+}
+
+::-webkit-scrollbar-thumb{
+    background:#00d4ff;
+    border-radius:10px;
 }
     </style>
 </head>
